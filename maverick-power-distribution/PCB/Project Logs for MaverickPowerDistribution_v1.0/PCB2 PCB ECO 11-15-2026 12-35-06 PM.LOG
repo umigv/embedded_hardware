@@ -1,0 +1,5 @@
+Change Physical Footprint: Designator=J1 PWR Old Footprint=CONN_1868076_PXC New Footprint=CONN_1868076_PXC
+Change Physical Footprint: Designator=J MTR1A Old Footprint=CONN_1868076_PXC New Footprint=CONN_1868076_PXC
+Change Physical Footprint: Designator=J MTR1B Old Footprint=CONN_1868076_PXC New Footprint=CONN_1868076_PXC
+Change Physical Footprint: Designator=R_BaseB Old Footprint=RESC1607X60N New Footprint=RESC1607X60N
+Change Physical Footprint: Designator=U2B Old Footprint=XDCR_ACS711KEXLT-15AB-T New Footprint=XDCR_ACS711KEXLT-15AB-T

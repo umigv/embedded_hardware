@@ -1036,40 +1036,6 @@ GenerateClassCluster=0
 DocumentUniqueId=RGVBXKDE
 
 [Document59]
-DocumentPath=CAMtastic1.Cam
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document60]
-DocumentPath=CAMtastic2.Cam
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document61]
 DocumentPath=DF2S6P2FS,L3M.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -1086,7 +1052,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=JWJKHPXS
 
-[Document62]
+[Document60]
 DocumentPath=DF2S6P2FS,L3M.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -1103,7 +1069,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=POHWNFSP
 
-[Document63]
+[Document61]
 DocumentPath=PCB2.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -1120,7 +1086,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=QPVCTPYY
 
-[Document64]
+[Document62]
 DocumentPath=components\CRCW040210K0FKED\Altium\CRCW040210K0FKED\CRCW040210K0FKED.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -1137,7 +1103,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=OKOQHTJK
 
-[Document65]
+[Document63]
 DocumentPath=components\CRCW040210K0FKED\Altium\CRCW040210K0FKED\CRCW040210K0FKED.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -1154,7 +1120,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document66]
+[Document64]
 DocumentPath=components\1868076\Altium\1868076\1868076.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -1171,7 +1137,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=XNMJACGE
 
-[Document67]
+[Document65]
 DocumentPath=components\1868076\Altium\1868076\1868076.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -1187,6 +1153,40 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
+
+[Document66]
+DocumentPath=components\EG1218\EG1218\EG1218.SchLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
+[Document67]
+DocumentPath=components\EG1218\EG1218\SW_EG1218.PcbLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=XFIHVQAN
 
 [GeneratedDocument1]
 DocumentPath=Project Outputs for MaverickPowerDistribution_v1.0\Design Rule Check - PCB1.html

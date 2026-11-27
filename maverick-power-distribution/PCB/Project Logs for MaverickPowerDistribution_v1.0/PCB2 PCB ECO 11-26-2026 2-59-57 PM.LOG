@@ -1,0 +1,107 @@
+Removed Pin From Net: NetName=OPAMP1_VINP Pin=U1-6
+Added Component: Designator=R5(RESC1607X60N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RC0603FR-07100KL/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RC0603FR-07100KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603 Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RC0603FR-07100KL/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0O"; VariantName = "[No Variations]"
+Added Component: Designator=R6(RESC1607X60N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RC0603FR-07100KL/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RC0603FR-07100KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603 Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RC0603FR-07100KL/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0O"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=3V3 Pin=BEAD1-1
+Added Pin To Net: NetName=3V3 Pin=C5-2
+Added Pin To Net: NetName=3V3 Pin=C6-2
+Added Pin To Net: NetName=3V3 Pin=C7-2
+Added Pin To Net: NetName=3V3 Pin=LDO_1-2
+Added Pin To Net: NetName=3V3 Pin=LDO_1-4
+Added Pin To Net: NetName=3V3 Pin=R5-2
+Added Pin To Net: NetName=OPAMP1_VINP Pin=R6-2
+Added Pin To Net: NetName=3V3 Pin=U1-1
+Added Pin To Net: NetName=3V3 Pin=U1-17
+Change Net Name : Old Net Name=OPAMP1_VINP New Net Name=Vdd_scaled
+Added Pin To Net: NetName=OPAMP1_VINP Pin=R5-1
+Added Pin To Net: NetName=OPAMP1_VINP Pin=R6-1
+Added Pin To Net: NetName=OPAMP1_VINP Pin=U1-6
+Added Net: Name=OPAMP1_VINP
+Added Member To Class: ClassName=MCU Member=Component B_OLED1 Button Switch
+Added Member To Class: ClassName=MCU Member=Component B_RST1 Button Switch
+Added Member To Class: ClassName=MCU Member=Component BEAD1 GZ1608D601TF
+Added Member To Class: ClassName=F1 Member=Component BLOWN_LEDA (BLOWN_LED) KT-0603R
+Added Member To Class: ClassName=F2 Member=Component BLOWN_LEDB (BLOWN_LED) KT-0603R
+Added Member To Class: ClassName=MCU Member=Component C1 C0603C105K4RACTU
+Added Member To Class: ClassName=MCU Member=Component C2 C0603C105K4RACTU
+Added Member To Class: ClassName=MCU Member=Component C3 C0603C105K4RACTU
+Added Member To Class: ClassName=MCU Member=Component C4 C0603C105K4RACTU
+Added Member To Class: ClassName=MCU Member=Component C5 C0603C105K4RACTU
+Added Member To Class: ClassName=MCU Member=Component C6 C0603C105K4RACTU
+Added Member To Class: ClassName=MCU Member=Component C7 C0603C105K4RACTU
+Added Member To Class: ClassName=MCU Member=Component C8 C0603C105K4RACTU
+Added Member To Class: ClassName=I1 Member=Component C9A (C9) CC0805KRX7R9BB104
+Added Member To Class: ClassName=I2 Member=Component C9B (C9) CC0805KRX7R9BB104
+Added Member To Class: ClassName=I1 Member=Component C10A (C10) C0603C105K4RACTU
+Added Member To Class: ClassName=I2 Member=Component C10B (C10) C0603C105K4RACTU
+Added Member To Class: ClassName=Mass Storage Member=Component C15 C0603C105K4RACTU
+Added Member To Class: ClassName=128x64 OLED Member=Component C16 C0603C105K4RACTU
+Added Member To Class: ClassName=128x64 OLED Member=Component C17 C0603C105K4RACTU
+Added Member To Class: ClassName=128x64 OLED Member=Component C18 C0603C105K4RACTU
+Added Member To Class: ClassName=128x64 OLED Member=Component C19 C0603C105K4RACTU
+Added Member To Class: ClassName=128x64 OLED Member=Component C20 C0603C105K4RACTU
+Added Member To Class: ClassName=128x64 OLED Member=Component C21 C0603C105K4RACTU
+Added Member To Class: ClassName=Buck + LDO Member=Component C22 C0603C105K4RACTU
+Added Member To Class: ClassName=Buck + LDO Member=Component C23 C0603C105K4RACTU
+Added Member To Class: ClassName=Buck + LDO Member=Component C24 C0603C105K4RACTU
+Added Member To Class: ClassName=Buck + LDO Member=Component C25 C0603C105K4RACTU
+Added Member To Class: ClassName=Power Member=Component D1 DF2S6.2FS,L3M
+Added Member To Class: ClassName=F1 Member=Component D_Base1A (D_Base1) Diode
+Added Member To Class: ClassName=F2 Member=Component D_Base1B (D_Base1) Diode
+Added Member To Class: ClassName=MCU Member=Component D_LED1 LTST-C190GKT
+Added Member To Class: ClassName=MCU Member=Component D_LED2 LTST-C190GKT
+Added Member To Class: ClassName=F1 Member=Component Fuse1A (Fuse1) 178.6165.0002
+Added Member To Class: ClassName=F2 Member=Component Fuse1B (Fuse1) 178.6165.0002
+Added Member To Class: ClassName=MCU Member=Component H_OLED1 4-pin Header
+Added Member To Class: ClassName=MCU Member=Component H_SD1 4-pin Header
+Added Member To Class: ClassName=Power Member=Component J1 PWR 1868076
+Added Member To Class: ClassName=Debugger Member=Component J2 FTSH-107-01-L-DV-K
+Added Member To Class: ClassName=MCU Member=Component J_OLED PPTC041LFBN-RC
+Added Member To Class: ClassName=F1 Member=Component J MTR1A (J MTR1) 1868076
+Added Member To Class: ClassName=F2 Member=Component J MTR1B (J MTR1) 1868076
+Added Member To Class: ClassName=Buck + LDO Member=Component L1 74439325056
+Added Member To Class: ClassName=Buck + LDO Member=Component LDO_1 AMS1117-3.3
+Added Member To Class: ClassName=Mass Storage Member=Component MICRO_SD1 TF-01A
+Added Member To Class: ClassName=128x64 OLED Member=Component OLED1 N096-2864KSWEG01-H30
+Added Member To Class: ClassName=F1 Member=Component Q1A (Q1) SS8050(RANGE:200-350)
+Added Member To Class: ClassName=F2 Member=Component Q1B (Q1) SS8050(RANGE:200-350)
+Added Member To Class: ClassName=Power Member=Component R1 RC0603FR-07100KL
+Added Member To Class: ClassName=Power Member=Component R2 RC0603FR-07100KL
+Added Member To Class: ClassName=Power Member=Component R3 RC0603FR-07100KL
+Added Member To Class: ClassName=MCU Member=Component R4 RC0603FR-07100KL
+Added Member To Class: ClassName=Power Member=Component R5 RC0603FR-07100KL
+Added Member To Class: ClassName=Power Member=Component R6 RC0603FR-07100KL
+Added Member To Class: ClassName=MCU Member=Component R10 RC0603FR-07100KL
+Added Member To Class: ClassName=MCU Member=Component R11 RC0603FR-07100KL
+Added Member To Class: ClassName=MCU Member=Component R12 RC0603FR-07100KL
+Added Member To Class: ClassName=MCU Member=Component R13 RC0603FR-07100KL
+Added Member To Class: ClassName=MCU Member=Component R14 RC0603FR-07100KL
+Added Member To Class: ClassName=MCU Member=Component R15 RC0603FR-07100KL
+Added Member To Class: ClassName=MCU Member=Component R16 RC0603FR-07100KL
+Added Member To Class: ClassName=I1 Member=Component R17A (R17) RC0603FR-07100KL
+Added Member To Class: ClassName=I2 Member=Component R17B (R17) RC0603FR-07100KL
+Added Member To Class: ClassName=128x64 OLED Member=Component R20 RC0603FR-07100KL
+Added Member To Class: ClassName=Buck + LDO Member=Component R21 RC0603FR-07100KL
+Added Member To Class: ClassName=Buck + LDO Member=Component R22 RC0603FR-07100KL
+Added Member To Class: ClassName=F1 Member=Component R_BaseA (R_Base) RC0603FR-07100KL
+Added Member To Class: ClassName=F2 Member=Component R_BaseB (R_Base) RC0603FR-07100KL
+Added Member To Class: ClassName=F1 Member=Component R_BLOWN1A (R_BLOWN1) RC0603FR-07100KL
+Added Member To Class: ClassName=F2 Member=Component R_BLOWN1B (R_BLOWN1) RC0603FR-07100KL
+Added Member To Class: ClassName=MCU Member=Component U1 STM32L412KBT6
+Added Member To Class: ClassName=I1 Member=Component U2A (U2) ACS711KEXLT-15AB-T
+Added Member To Class: ClassName=I2 Member=Component U2B (U2) ACS711KEXLT-15AB-T
+Added Member To Class: ClassName=Buck + LDO Member=Component U3 TPS561201DDCT
+Added Member To Class: ClassName=MCU Member=Component X1 32.768kHz
+Added Rule: Name=Schematic Supply Nets_3
+Added Rule: Name=Schematic Supply Nets_4

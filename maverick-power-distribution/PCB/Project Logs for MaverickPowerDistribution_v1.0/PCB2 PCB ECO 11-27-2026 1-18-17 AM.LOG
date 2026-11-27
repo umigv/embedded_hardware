@@ -1,0 +1,12 @@
+Change Physical Footprint: Designator=BEAD1 Old Footprint=BEADC1608X95N New Footprint=BEADC1608X95N
+Change Physical Footprint: Designator=C16 Old Footprint=CAPC1608X90N New Footprint=CAPC1608X90N
+Change Physical Footprint: Designator=C17 Old Footprint=CAPC1608X90N New Footprint=CAPC1608X90N
+Change Physical Footprint: Designator=C22 Old Footprint=CAPC1608X90N New Footprint=CAPC1608X90N
+Change Physical Footprint: Designator=C23 Old Footprint=CAPC1608X90N New Footprint=CAPC1608X90N
+Change Physical Footprint: Designator=C24 Old Footprint=CAPC1608X90N New Footprint=CAPC1608X90N
+Change Physical Footprint: Designator=H_OLED1 Old Footprint=4-pin Header New Footprint=4-pin Header
+Change Physical Footprint: Designator=H_SD1 Old Footprint=4-pin Header New Footprint=4-pin Header
+Change Physical Footprint: Designator=J_OLED Old Footprint=SULLINS_PPTC041LFBN-RC New Footprint=SULLINS_PPTC041LFBN-RC
+Change Physical Footprint: Designator=L1 Old Footprint=WE-XHMI_4040 New Footprint=WE-XHMI_4040
+Change Physical Footprint: Designator=R12 Old Footprint=RESC1607X60N New Footprint=RESC1607X60N
+Change Physical Footprint: Designator=U1 Old Footprint=LQFP-32 New Footprint=LQFP-32
