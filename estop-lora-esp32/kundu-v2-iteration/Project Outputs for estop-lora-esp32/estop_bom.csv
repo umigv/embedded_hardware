@@ -1,0 +1,18 @@
+Line #,Description,Designator,Revision ID,Revision State,Revision Status,Quantity,Manufacturer 1,Manufacturer Part Number 1,Manufacturer Lifecycle 1,Supplier 1,Supplier Part Number 1,Supplier Unit Price 1,Supplier Subtotal 1,Name,Footprint
+
+"","BATTERY HOLDER 9V PC PIN","BT1","","Not managed","","1","","","","","","","","BA9VPC","BAT_BA9VPC"
+"","Multi-Layer Ceramic Capacitor 10uF 25V X6S ±10% 1206 Emboss T/R","C1, C4, C5","","Unknown server","","3","KOA Speer","RK73H1JTTD3902D","Volume Production","Arrow Electronics","RK73H1JTTD3902D","0.1349","0.4047","GRT31MC81E106KE01L","FP-GRT31M-0_15-MFG"
+"","Chip Multilayer Ceramic Capacitors for General Purpose, 0603, 0.10uF, X7R, 15%, 10%, 100V","C2, C3","","Unknown server","","2","Murata","GRM188R72A104KA35D","Volume Production","Arrow Electronics","GRM188R72A104KA35D","0.144","0.288","GRM188R72A104KA35D","FP-GRM188-0_1-e0_2_0_5-IPC_B"
+"","Cap Ceramic 22uF 16V X5R ±20% Pad SMD 0603 +85°C T/R","C6","","Unknown server","","1","Samsung Electro-Mechanics","CL10A226MO7JZNC","Volume Production","DigiKey","1276-7076-6-ND","0.75","0.75","CL10A226MO7JZNC","FP-CL10-IPC_B"
+"","Chip Multilayer Ceramic Capacitors for General Purpose, 0402, 1.0uF, X6S, 22%, 10%, 10V","C7","","Unknown server","","1","Murata","GRM155C81A105KA12J","Volume Production","DigiKey","490-GRM155C81A105KA12JDKR-ND","0.11","0.11","GRM155C81A105KA12J","FP-GRM155-0_05-IPC_A"
+"","LED RED CLEAR T/H","D1","","Unknown server","","1","Diodes Inc.","LTL-1CHEE","Volume Production","DigiKey","160-1704-ND","0.19","0.19","LTL-1CHEE","FP-LTL-1CHEE-MFG"
+"","CONN SMA JACK STR EDGE MNT","J1","","Unknown server","","1","RF Solutions","CON-SMA-EDGE-S","","Mouser","223-CON-SMA-EDGE-S","2.67","2.67","CON-SMA-EDGE-S","FP-CON-SMA-EDGE-S-MFG"
+"","Shielded Multilayer Inductor 2.2uH ±20% 1200mA 137.5mO SMD 0806","L1","","Unknown server","","1","TDK","MLP2016H2R2MT0S1","Volume Production","Arrow Electronics","MLP2016H2R2MT0S1","0.2099","0.2099","MLP2016H2R2MT0S1","FP-MLP2016M-MFG"
+"","RX TXRX MOD WIFI TRACE ANT SMD","MD1","","Unknown server","","1","Espressif Systems","ESP32-WROOM-32E (4MB)","","","","","","ESP32-WROOM-32E (4MB)","FP-ESP32-WROOM-32E_4MB-MFG"
+"","Modified .025"" SQ Post Header, Through-hole, Vertical, -55 to 125 degC, 2.54 mm Pitch, 4-Pin, Male, RoHS","P1","","Unknown server","","1","Samtec","MTSW-104-07-G-S-170","Volume Production","Avnet","MTSW-104-07-G-S-170","0.41283","0.41283","MTSW-104-07-G-S-170","SMTC-MTSW-104-07-X-S-170"
+"","RES 220 OHM 0.4W 1% AXIAL","R1","","Unknown server","","1","Vishay","MBA02040C2200FC100","Volume Production","Arrow Electronics","MBA02040C2200FC100","0.211","0.211","MBA02040C2200FC100","FP-MBA0204-MFG"
+"","RES Thick Film, 10kO, 1%, 0.75W, 100ppm/°C, 2010","R2","","Unknown server","","1","Vishay","CRCW201010K0FKEF","Volume Production","Arrow Electronics","CRCW201010K0FKEF","0.0345","0.0345","CRCW201010K0FKEF","FP-CRCW2010-e3-IPC_B"
+"","SWITCH TACTILE SPST-NO 0.05A 24V","SW1","","Unknown server","","1","Omron","B3FS-1050P","Volume Production","","","","","B3FS-1050P","FP-B3FS-1050P-MFG"
+"","SWITCH TACTILE SPST-NO 0.05A 12V","SW2, SW3","","Unknown server","","2","Omron","B3U-1000P","Volume Production","RS (Formerly Allied Electronics)","70175988","0.75","1.5","B3U-1000P","FP-B3U-1000P-MFG"
+"","RFM95(W) - Low Power Long Range Transceiver Module V1.0","U1","","Not managed","","1","","","","","","","","RFM95W-915S2","XCVR_RFM95W-915S2"
+"","Buck Step Down Regulator with 3 to 17 V Input and 3.3 V Output, -40 to 85 degC, 8-Pin WSON (DSG), Green (RoHS & no Sb/Br)","U2","","Unknown server","","1","Texas Instruments (TI)","TPS62162DSGR","Volume Production","DigiKey","296-43671-6-ND","1.99","1.99","TPS62162DSGR","DSG0008A_V"
