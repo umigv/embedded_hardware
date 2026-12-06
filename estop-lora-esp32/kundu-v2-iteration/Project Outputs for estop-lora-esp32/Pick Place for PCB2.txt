@@ -1,0 +1,33 @@
+Altium Designer Pick and Place Locations
+C:\Users\Public\Documents\Altium\estop-lora-esp32\Project Outputs for estop-lora-esp32\Pick Place for PCB2.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       25/11/26
+Time:       14:30
+Revision:   b02a919f07f231eb4310775a6ac477878db7e9de
+Variant:    No variations
+Units used: mm
+
+Designator Comment                 Layer    Footprint                    Center-X(mm) Center-Y(mm) Rotation Description                                                                                                                 
+MD1        "ESP32-WROOM-32E (4MB)" TopLayer FP-ESP32-WROOM-32E_4MB-MFG   10.1800      51.1600      90       "RX TXRX MOD WIFI TRACE ANT SMD"                                                                                            
+U2         TPS62162DSGR            TopLayer DSG0008A_V                   8.5750       21.4750      0        "Buck Step Down Regulator with 3 to 17 V Input and 3.3 V Output, -40 to 85 degC, 8-Pin WSON (DSG), Green (RoHS & no Sb/Br)" 
+U1         RFM95W-915S2            TopLayer XCVR_RFM95W-915S2            64.7700      10.1600      90       "RFM95(W) - Low Power Long Range Transceiver Module V1.0"                                                                   
+SW3        B3U-1000P               TopLayer FP-B3U-1000P-MFG             41.2750      2.5400       0        "SWITCH TACTILE SPST-NO 0.05A 12V"                                                                                          
+SW2        B3U-1000P               TopLayer FP-B3U-1000P-MFG             34.9250      2.5400       0        "SWITCH TACTILE SPST-NO 0.05A 12V"                                                                                          
+SW1        B3FS-1050P              TopLayer FP-B3FS-1050P-MFG            7.9650       6.7950       90       "SWITCH TACTILE SPST-NO 0.05A 24V"                                                                                          
+R2         CRCW201010K0FKEF        TopLayer FP-CRCW2010-e3-IPC_B         26.6700      34.2900      90       "RES Thick Film, 10kO, 1%, 0.75W, 100ppm/°C, 2010"                                                                          
+R1         MBA02040C2200FC100      TopLayer FP-MBA0204-MFG               23.4950      5.0800       90       "RES 220 OHM 0.4W 1% AXIAL"                                                                                                 
+P1         MTSW-104-07-G-S-170     TopLayer SMTC-MTSW-104-07-X-S-170     2.5400       19.6850      90       "Modified .025" SQ Post Header, Through-hole, Vertical, -55 to 125 degC, 2.54 mm Pitch, 4-Pin, Male, RoHS"                  
+L1         MLP2016H2R2MT0S1        TopLayer FP-MLP2016M-MFG              13.3350      17.7800      0        "Shielded Multilayer Inductor 2.2uH ±20% 1200mA 137.5mO SMD 0806"                                                           
+J1         CON-SMA-EDGE-S          TopLayer FP-CON-SMA-EDGE-S-MFG        84.4550      5.7150       270      "CONN SMA JACK STR EDGE MNT"                                                                                                
+D1         LTL-1CHEE               TopLayer FP-LTL-1CHEE-MFG             16.5100      4.4450       0        "LED RED CLEAR T/H"                                                                                                         
+C7         GRM155C81A105KA12J      TopLayer FP-GRM155-0_05-IPC_A         26.1914      42.5450      0        "Chip Multilayer Ceramic Capacitors for General Purpose, 0402, 1.0uF, X6S, 22%, 10%, 10V"                                   
+C6         CL10A226MO7JZNC         TopLayer FP-CL10-IPC_B                12.7000      22.2250      0        "Cap Ceramic 22uF 16V X5R ±20% Pad SMD 0603 +85°C T/R"                                                                      
+C5         GRT31MC81E106KE01L      TopLayer FP-GRT31M-0_15-MFG           8.8900       17.7800      0        "Multi-Layer Ceramic Capacitor 10uF 25V X6S ±10% 1206 Emboss T/R"                                                           
+C4         GRT31MC81E106KE01L      TopLayer FP-GRT31M-0_15-MFG           71.1200      23.4950      0        "Multi-Layer Ceramic Capacitor 10uF 25V X6S ±10% 1206 Emboss T/R"                                                           
+C3         GRM188R72A104KA35D      TopLayer FP-GRM188-0_1-e0_2_0_5-IPC_B 76.2000      23.4950      0        "Chip Multilayer Ceramic Capacitors for General Purpose, 0603, 0.10uF, X7R, 15%, 10%, 100V"                                 
+C2         GRM188R72A104KA35D      TopLayer FP-GRM188-0_1-e0_2_0_5-IPC_B 3.1750       36.8300      0        "Chip Multilayer Ceramic Capacitors for General Purpose, 0603, 0.10uF, X7R, 15%, 10%, 100V"                                 
+C1         GRT31MC81E106KE01L      TopLayer FP-GRT31M-0_15-MFG           3.8100       32.3850      0        "Multi-Layer Ceramic Capacitor 10uF 25V X6S ±10% 1206 Emboss T/R"                                                           
+BT1        BA9VPC                  TopLayer BAT_BA9VPC                   53.9200      44.3550      180      "BATTERY HOLDER 9V PC PIN"                                                                                                  

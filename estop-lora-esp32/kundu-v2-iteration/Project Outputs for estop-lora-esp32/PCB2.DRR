@@ -1,0 +1,21 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: PCB2.PcbDoc   11/25/2026  2:15:18 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : PCB2.TXT
+ASCII RectHoles File : PCB2-RectHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.2mm (8mil)                                              Round             2         PTH        0.80mm (0.03inch)
+T2      0.305mm (12mil)                                           Round             549       PTH        1904.52mm (74.98inch)
+T3      0.65mm (26mil)                                            Round             2         PTH        5.00mm (0.20inch)
+T4      0.66mm (26mil)                                            Rectangle         2         PTH        29.51mm (1.16inch)
+T5      0.8mm (31mil)                                             Round             2         PTH        2.54mm (0.10inch)
+T6      1.02mm (40mil)                                            Round             4         PTH        7.62mm (0.30inch)
+T7      2.54mm (100mil)                                           Round             3         NPTH       53.08mm (2.09inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              564
+
+Total Processing Time (hh:mm:ss) : 00:00:00
